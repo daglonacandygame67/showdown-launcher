@@ -82,9 +82,9 @@
   },
   {
    "path": "mods/showdown-0.9.0.jar",
-   "url": "https://github.com/daglonacandygame67/showdown-launcher/releases/download/pack-2026-12-10/showdown-0.9.0.jar",
-   "sha1": "3b3eaeec23217b7aa949508d1eb498f62a6dd58c",
-   "size": 35530162,
+   "url": "https://github.com/daglonacandygame67/showdown-launcher/releases/download/pack-2026-12-10/showdown-0.9.1.jar",
+   "sha1": "0f450e2984d3a891392a4bff9083a7da79354850",
+   "size": 36321536,
    "lite": true,
    "name": "Showdown SMP"
   },
