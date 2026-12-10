@@ -1,0 +1,121 @@
+{
+ "name": "Showdown SMP",
+ "server": "sgp3.space-node.net:28736",
+ "mc": "26.2",
+ "loaderType": "fabric",
+ "loader": "0.20.1",
+ "launcherVersion": "1.0.0",
+ "msClientId": "708e91b5-99f8-4a1d-80ec-e746cbb24771",
+ "discord": "https://discord.gg/Ws2W9pazNT",
+ "icon": "data:image/png;base64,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",
+ "news": [
+  {
+   "title": "Season 1 is here",
+   "date": "2026-12-10",
+   "text": "New cherry blossom spawn with an airport, planes and ships, Christmas and Lantern Festival events. Applications are open on the Discord."
+  }
+ ],
+ "files": [
+  {
+   "path": "mods/fabric-api-0.161.1+26.2.jar",
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/cSTVVyPF/fabric-api-0.161.1%2B26.2.jar",
+   "sha1": "e9103a5da4ab3848d7b881c19b42ef6750cc6679",
+   "size": 2574576,
+   "lite": true,
+   "name": "Fabric API"
+  },
+  {
+   "path": "mods/voicechat-fabric-2.6.27+26.2.jar",
+   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/ul3tRpKz/voicechat-fabric-2.6.27%2B26.2.jar",
+   "sha1": "42f718b4f2c4b05a7c3b6b4eaa51a49d043d9740",
+   "size": 5595129,
+   "lite": true,
+   "name": "Simple Voice Chat"
+  },
+  {
+   "path": "mods/immersive_aircraft-fabric-1.7.0+26.2.jar",
+   "url": "https://cdn.modrinth.com/data/x3HZvrj6/versions/DWFVycGK/immersive_aircraft-fabric-1.7.0%2B26.2.jar",
+   "sha1": "a1b9e82bc0ef2901d42134acfb63d591a1ce592b",
+   "size": 2566445,
+   "lite": true,
+   "name": "Immersive Aircraft"
+  },
+  {
+   "path": "mods/shippy-ships-1.0.28.2-FABRIC-MC-26.2.jar",
+   "url": "https://cdn.modrinth.com/data/oxBNHOmi/versions/3ArVRD99/shippy-ships-1.0.28.2-FABRIC-MC-26.2.jar",
+   "sha1": "127af5592a07cf843c482f2175b3c02930aee138",
+   "size": 2601322,
+   "lite": true,
+   "name": "Shippy Ships"
+  },
+  {
+   "path": "mods/ingeniumapi-1.1-FABRIC-MC-26.X.jar",
+   "url": "https://cdn.modrinth.com/data/bhnA6sV8/versions/bRhQB9Tl/ingeniumapi-1.1-FABRIC-MC-26.X.jar",
+   "sha1": "c932919958eaa7908a86b0074946f5b72d4ee846",
+   "size": 13267,
+   "lite": true,
+   "name": "Ingenium API"
+  },
+  {
+   "path": "mods/sodium-fabric-0.9.2+mc26.2.jar",
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/xJZxADzI/sodium-fabric-0.9.2%2Bmc26.2.jar",
+   "sha1": "62a70961a5b3e06938e06ab5f2dc4c5a51cf3323",
+   "size": 1885572,
+   "lite": true,
+   "name": "Sodium"
+  },
+  {
+   "path": "mods/iris-fabric-1.11.4+mc26.2.jar",
+   "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/gxZWWnKH/iris-fabric-1.11.4%2Bmc26.2.jar",
+   "sha1": "bd0b24731a94b8fe164531e6345718d30ab08ed2",
+   "size": 2821616,
+   "lite": false,
+   "name": "Iris Shaders"
+  },
+  {
+   "path": "shaderpacks/ComplementaryReimagined_r5.9.3.zip",
+   "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/Bqen1mJX/ComplementaryReimagined_r5.9.3.zip",
+   "sha1": "838139b54cddb56b2e83cd260d8efd960ac536d6",
+   "size": 553397,
+   "lite": false,
+   "name": "Complementary Shaders - Reimagined"
+  },
+  {
+   "path": "mods/showdown-0.9.0.jar",
+   "url": "https://github.com/daglonacandygame67/showdown-launcher/releases/download/pack-2026-12-10/showdown-0.9.0.jar",
+   "sha1": "3b3eaeec23217b7aa949508d1eb498f62a6dd58c",
+   "size": 35530162,
+   "lite": true,
+   "name": "Showdown SMP"
+  },
+  {
+   "path": "mods/miniaturia_legacy-1.0-port26.2.jar",
+   "url": "https://github.com/daglonacandygame67/showdown-launcher/releases/download/pack-2026-12-10/miniaturia_legacy-1.0-port26.2.jar",
+   "sha1": "e8059a7122d5d79d3e73235c7912927454481f81",
+   "size": 1196032,
+   "lite": true,
+   "name": "MiniaTuria Legacy (26.2 port)"
+  },
+  {
+   "path": "resourcepacks/MiniaTuria Legacy 26.2.zip",
+   "url": "https://github.com/daglonacandygame67/showdown-launcher/releases/download/pack-2026-12-10/MiniaTuria-Legacy-26.2.zip",
+   "sha1": "6b61ec3a499fd115a9ddbbc5c9e8a104785a968c",
+   "size": 58371784,
+   "lite": true,
+   "name": "MiniaTuria Legacy resource pack"
+  },
+  {
+   "path": "resourcepacks/Showdown Aircraft.zip",
+   "url": "https://github.com/daglonacandygame67/showdown-launcher/releases/download/pack-2026-12-10/Showdown-Aircraft.zip",
+   "sha1": "c4b2a773b831f78825ac097b38b905a8441ee9e4",
+   "size": 313363,
+   "lite": true,
+   "name": "Showdown Aircraft (Japanese)"
+  }
+ ],
+ "manual": [],
+ "overrides": {
+  "options.txt": "cmVzb3VyY2VQYWNrczpbInZhbmlsbGEiLCJmaWxlL01pbmlhVHVyaWEgTGVnYWN5IDI2LjIuemlwIiwiZmlsZS9TaG93ZG93biBBaXJjcmFmdC56aXAiXQpvbmJvYXJkQWNjZXNzaWJpbGl0eTpmYWxzZQpza2lwTXVsdGlwbGF5ZXJXYXJuaW5nOnRydWUK",
+  "config/iris.properties": "c2hhZGVyUGFjaz1Db21wbGVtZW50YXJ5UmVpbWFnaW5lZF9yNS45LjMuemlwCmVuYWJsZVNoYWRlcnM9dHJ1ZQo="
+ }
+}
