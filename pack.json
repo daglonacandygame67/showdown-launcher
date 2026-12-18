@@ -20,6 +20,11 @@
    "text": "Ender-Man, a new HUD, car dealers in every town, villagers that fight back and more realistic sound and rain."
   },
   {
+   "title": "New season build",
+   "date": "2026-12-18",
+   "text": "Ender-Man, a new HUD, car dealers in every town, villagers that fight back and more realistic sound and rain."
+  },
+  {
    "title": "Season 1 is here",
    "date": "2026-12-10",
    "text": "New cherry blossom spawn with an airport, planes and ships, Christmas and Lantern Festival events. Applications are open on the Discord."
@@ -301,8 +306,8 @@
   },
   {
    "path": "mods/showdown-0.9.8-26.1.2.jar",
-   "sha1": "c4b17284a1572945c86bb94c9afe2f8eca7b0042",
-   "size": 46069540,
+   "sha1": "b6d1c0af1775adf8a8dd30c393aa1a75cc2b872b",
+   "size": 47339415,
    "name": "showdown-0.9.8-26.1.2",
    "url": "https://github.com/daglonacandygame67/showdown-launcher/releases/download/pack-2026-12-18/showdown-0.9.8-26.1.2.jar"
   },
