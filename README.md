@@ -1,6 +1,6 @@
 # Showdown SMP Launcher
 
-Installs and starts **Showdown SMP** in one click: Minecraft with Fabric, the Showdown mod, planes, ships, voice chat
+Installs and starts **Showdown SMP** in one click: Minecraft 26.1.2 with NeoForge, the Showdown mod, planes, cars, trains, voice chat
 and (on Full graphics) shaders. It keeps everything up to date and joins the server.
 
 ## Download
@@ -15,7 +15,7 @@ Mac: unzip, drag to Applications, then right-click > Open the first time. If mac
 You need Minecraft: Java Edition. Sign in with your Microsoft account inside the launcher.
 
 ## Safety
-Every file is downloaded from its official source (Modrinth, Mojang, Fabric) and checked against the SHA-1 in `pack.json`
+Every file is downloaded from its official source (Modrinth, Mojang, NeoForge) or this repo's releases and checked against the SHA-1 in `pack.json`
 before it's used; a changed or tampered file is refused. Mods were also scanned for malware before being added.
 
 ## For the server owner
