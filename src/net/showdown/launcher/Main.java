@@ -15,7 +15,7 @@ import java.util.List;
 
 /** The Showdown SMP launcher window. */
 public final class Main {
-    static final String VERSION = "1.1.1";
+    static final String VERSION = "1.2.0";
     static final String SITE = System.getProperty("showdown.site", "https://github.com/daglonacandygame67/showdown-launcher");
     static final String PACK_URL = System.getProperty("showdown.pack", "https://raw.githubusercontent.com/daglonacandygame67/showdown-launcher/main/pack.json");
 
@@ -187,7 +187,8 @@ public final class Main {
                 news.setCaretPosition(0);
                 String latest = Json.str(pack.get("launcherVersion"));
                 if (latest != null && newer(latest, VERSION))
-                    setStatus("A new launcher (" + latest + ") is available at " + SITE + " - this one still works.", false);
+                    setStatus(pack.get("launcherJar") != null ? "Launcher " + latest + " is ready - it starts next time you open the launcher."
+                            : "A new launcher (" + latest + ") is available at " + SITE + " - this one still works.", false);
             });
             pingLoop();
         }, "pack").start();
