@@ -7,7 +7,7 @@ from PIL import Image
 
 HERE = Path(__file__).resolve().parent
 jar, out = Path(sys.argv[1]), Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
-VERSION = "1.0.0"
+VERSION = "1.2.0"
 UA = {'User-Agent': 'showdown-launcher-build/1.0'}
 
 def get(url): return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=300).read()
