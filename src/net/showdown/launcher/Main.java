@@ -15,7 +15,7 @@ import java.util.List;
 
 /** The Showdown SMP launcher window. */
 public final class Main {
-    static final String VERSION = "1.2.0";
+    static final String VERSION = "1.2.1";
     static final String SITE = System.getProperty("showdown.site", "https://github.com/daglonacandygame67/showdown-launcher");
     static final String PACK_URL = System.getProperty("showdown.pack", "https://raw.githubusercontent.com/daglonacandygame67/showdown-launcher/main/pack.json");
 
@@ -131,6 +131,10 @@ public final class Main {
         play.addActionListener(e -> playAsync());
         c.insets = new Insets(0, 0, 8, 0);
         side.add(play, c);
+        JButton myMods = link("My mods");
+        myMods.addActionListener(e -> myModsDialog());
+        c.insets = new Insets(0, 0, 2, 0);
+        side.add(myMods, c);
         JButton folder = link("Open game folder");
         folder.addActionListener(e -> { try { Files.createDirectories(Game.HOME); Desktop.getDesktop().open(Game.HOME.toFile()); } catch (Exception ignored) {} });
         c.insets = new Insets(0, 0, 0, 0);
@@ -426,6 +430,67 @@ public final class Main {
         }).start());
         d.addWindowListener(new WindowAdapter() { @Override public void windowClosed(WindowEvent e) { t.stop(); } });
         t.start();
+    }
+
+    /** My mods: the player's own extra mods. Add (file picker or drag and drop), remove, open the folder. Installed on the next Play. */
+    void myModsDialog() {
+        Path dir = Game.myModsDir();
+        try { Files.createDirectories(dir); } catch (IOException ignored) {}
+        JDialog d = new JDialog(frame, "My mods", true);
+        DefaultListModel<String> model = new DefaultListModel<>();
+        Runnable reload = () -> {
+            model.clear();
+            try (var ds = Files.newDirectoryStream(dir, "*.jar")) { List<String> n = new ArrayList<>(); for (Path p : ds) n.add(p.getFileName().toString()); Collections.sort(n); n.forEach(model::addElement); }
+            catch (IOException ignored) {}
+        };
+        reload.run();
+        JList<String> list = new JList<>(model);
+        list.setVisibleRowCount(10);
+        java.util.function.Consumer<List<File>> add = files -> {
+            int n = 0;
+            for (File f : files) {
+                if (!f.getName().toLowerCase(Locale.ROOT).endsWith(".jar")) continue;
+                try { Files.copy(f.toPath(), dir.resolve(f.getName()), StandardCopyOption.REPLACE_EXISTING); n++; } catch (IOException ignored) {}
+            }
+            reload.run();
+            if (n > 0) setStatus("Added " + n + " mod" + (n > 1 ? "s" : "") + ". They're installed when you press Play.", false);
+        };
+        list.setTransferHandler(new TransferHandler() {                       // drag .jar files onto the list
+            @Override public boolean canImport(TransferSupport s) { return s.isDataFlavorSupported(java.awt.datatransfer.DataFlavor.javaFileListFlavor); }
+            @SuppressWarnings("unchecked")
+            @Override public boolean importData(TransferSupport s) {
+                try { add.accept((List<File>) s.getTransferable().getTransferData(java.awt.datatransfer.DataFlavor.javaFileListFlavor)); return true; }
+                catch (Exception e) { return false; }
+            }
+        });
+        JButton addB = new JButton("Add mods...");
+        addB.addActionListener(e -> {
+            JFileChooser fc = new JFileChooser(Paths.get(System.getProperty("user.home"), "Downloads").toFile());
+            fc.setMultiSelectionEnabled(true);
+            fc.setFileFilter(new javax.swing.filechooser.FileNameExtensionFilter("Mod files (.jar)", "jar"));
+            if (fc.showOpenDialog(d) == JFileChooser.APPROVE_OPTION) add.accept(Arrays.asList(fc.getSelectedFiles()));
+        });
+        JButton removeB = new JButton("Remove");
+        removeB.addActionListener(e -> {
+            for (String n : list.getSelectedValuesList()) {
+                try { Files.deleteIfExists(dir.resolve(n)); Files.deleteIfExists(Game.HOME.resolve("mods").resolve(n)); } catch (IOException ignored) {}
+            }
+            reload.run();
+        });
+        JButton openB = new JButton("Open folder");
+        openB.addActionListener(e -> { try { Desktop.getDesktop().open(dir.toFile()); } catch (Exception ignored) {} });
+        JButton closeB = new JButton("Done");
+        closeB.addActionListener(e -> d.dispose());
+        JPanel p = new JPanel(new BorderLayout(0, 10));
+        p.setBorder(new EmptyBorder(16, 18, 16, 18));
+        p.add(new JLabel("<html><b>Your own mods</b>, added on top of the Showdown pack. Drag .jar files here or press <b>Add mods</b>.<br>"
+                + "They must be for <b>Minecraft " + (pack != null ? esc(Json.str(pack.get("mc"))) : "26.1.2") + " NeoForge</b> (Fabric mods often work too).<br>"
+                + "<span style='color:gray'>Client mods (minimaps, HUDs, shaders) work anywhere. Mods that add blocks or items only work if the server has them too.</span></html>"), BorderLayout.NORTH);
+        p.add(new JScrollPane(list), BorderLayout.CENTER);
+        JPanel btns = new JPanel(new FlowLayout(FlowLayout.RIGHT, 8, 0));
+        btns.add(openB); btns.add(removeB); btns.add(addB); btns.add(closeB);
+        p.add(btns, BorderLayout.SOUTH);
+        d.setContentPane(p); d.setSize(620, 420); d.setLocationRelativeTo(frame); d.setVisible(true);
     }
 
     private void progress(String text, double f) {
