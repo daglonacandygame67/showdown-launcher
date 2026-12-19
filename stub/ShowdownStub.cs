@@ -13,11 +13,11 @@ using System.Windows.Forms;
 
 [assembly: AssemblyTitle("Showdown Launcher")]
 [assembly: AssemblyProduct("Showdown SMP")]
-[assembly: AssemblyFileVersion("1.1.1.0")]
-[assembly: AssemblyVersion("1.1.1.0")]
+[assembly: AssemblyFileVersion("1.2.0.0")]
+[assembly: AssemblyVersion("1.2.0.0")]
 
 static class ShowdownStub {
-    const string Version = "1.1.1";
+    const string Version = "1.2.0";
 
     [STAThread]
     static int Main() {
