@@ -113,6 +113,9 @@ final class Game {
         Files.move(tmp, dest, StandardCopyOption.REPLACE_EXISTING);
     }
 
+    /** Where the launcher keeps the player's own mods (added with My mods). */
+    static Path myModsDir() { return HOME.resolve("my-mods"); }
+
     // ========================================================================================= the pack (mods etc.)
     void installPack() throws IOException {
         List<Object> files = new ArrayList<>();
@@ -134,6 +137,20 @@ final class Game {
         }
         run(jobs, 6);
         List<Map<String, Object>> missing = installManual(want);
+        // the player's own mods (My mods in the launcher): copied in next to the pack and never cleaned away.
+        // A pack mod with the same file name always wins.
+        Set<String> keep = new HashSet<>(want);
+        Path mine = myModsDir();
+        if (Files.isDirectory(mine)) try (var ds = Files.newDirectoryStream(mine, "*.jar")) {
+            for (Path p : ds) {
+                String rel = "mods/" + p.getFileName();
+                if (want.contains(rel)) continue;
+                Path dest = HOME.resolve(rel);
+                Files.createDirectories(dest.getParent());
+                if (!Files.exists(dest) || Files.size(dest) != Files.size(p)) Files.copy(p, dest, StandardCopyOption.REPLACE_EXISTING);
+                keep.add(rel);
+            }
+        }
         // remove files from older pack versions (and the shader / big mods when switching to Lite)
         Path managed = LIB.resolve("managed.json");
         if (Files.exists(managed))
@@ -141,7 +158,7 @@ final class Game {
                 if (!want.contains(Json.str(p))) Files.deleteIfExists(HOME.resolve(Json.str(p)));
         // any other mod jar (e.g. left by the old installer, or an incompatible version) would clash: remove it
         try (var ds = Files.newDirectoryStream(HOME.resolve("mods"), "*.jar")) {
-            for (Path p : ds) if (!want.contains("mods/" + p.getFileName())) Files.deleteIfExists(p);
+            for (Path p : ds) if (!keep.contains("mods/" + p.getFileName())) Files.deleteIfExists(p);
         } catch (NoSuchFileException ignored) {}
         Files.createDirectories(LIB);
         Files.writeString(managed, Json.write(new ArrayList<>(want)));
