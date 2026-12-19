@@ -27,7 +27,7 @@ run(exe("javac"), "--release", "21", "-encoding", "UTF-8", "-d", work / "classes
 icon = HERE / "assets/icon.png"
 shutil.copy(icon, work / "classes/icon.png")
 (work / "jar").mkdir()
-run(exe("jar"), "--create", "--file", work / "jar/showdown-launcher.jar", "--main-class", "net.showdown.launcher.Main", "-C", work / "classes", ".")
+run(exe("jar"), "--create", "--file", work / "jar/showdown-launcher.jar", "--main-class", "net.showdown.launcher.Boot", "-C", work / "classes", ".")
 
 # .ico holding the PNG (Windows Vista and later read PNG icons)
 png = icon.read_bytes()
@@ -38,9 +38,9 @@ ico = struct.pack("<HHH", 0, 1, 1) + struct.pack("<BBBBHHII", w % 256, h % 256, 
 modules = "java.base,java.desktop,java.net.http,java.naming,jdk.naming.dns,java.management,jdk.management,jdk.crypto.mscapi,jdk.charsets,jdk.zipfs"
 run(exe("jlink"), "--add-modules", modules, "--strip-debug", "--no-header-files", "--no-man-pages", "--compress", "zip-6",
     "--output", work / "runtime")
-run(exe("jpackage"), "--type", "app-image", "--name", "Showdown Launcher", "--app-version", "1.0.0",
+run(exe("jpackage"), "--type", "app-image", "--name", "Showdown Launcher", "--app-version", "1.2.0",
     "--vendor", "Showdown SMP", "--input", work / "jar", "--main-jar", "showdown-launcher.jar",
-    "--main-class", "net.showdown.launcher.Main", "--runtime-image", work / "runtime", "--icon", work / "icon.ico",
+    "--main-class", "net.showdown.launcher.Boot", "--runtime-image", work / "runtime", "--icon", work / "icon.ico",
     "--java-options", "-Djavax.net.ssl.trustStoreType=Windows-ROOT", "--java-options", "-Dsun.java2d.uiScale.enabled=true",
     "--dest", work / "image")
 
@@ -50,8 +50,8 @@ with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
     for f in root.rglob("*"):
         if f.is_file(): z.write(f, f.relative_to(root))
     z.writestr("Showdown Launcher/READ ME.txt",
-               "Showdown SMP Launcher\r\n\r\nDouble-click 'Showdown Launcher.exe'. Press PLAY: it installs Minecraft 26.2 with Fabric, the\r\n"
-               "Showdown client mod and the graphics mods, keeps them up to date, and puts the server in your list.\r\n\r\n"
+               "Showdown SMP Launcher\r\n\r\nDouble-click 'Showdown Launcher.exe'. Press PLAY: it installs Minecraft 26.1.2 with NeoForge, the\r\n"
+               "Showdown mods and the graphics mods, keeps them (and itself) up to date, and joins the server.\r\n\r\n"
                "You need a Minecraft: Java Edition account. Keep this folder anywhere (Desktop, Documents...).\r\n"
                "Game files: %APPDATA%\\.showdown-smp\r\n")
 print("wrote", zpath, round(zpath.stat().st_size / 1e6, 1), "MB")
