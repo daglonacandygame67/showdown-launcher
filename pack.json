@@ -15,19 +15,19 @@
    "text": "Join Benihasu, Aonami, Kogane or Hisui with /faction. Faction wars: hold the points and bring the relic home. Traffic on the Loop Road, /car brings your car back, waystations replace the trains (/travel), boss defeat cutscenes and heavier hits."
   },
   {
+   "title": "Four factions",
+   "date": "2026-12-22",
+   "text": "Join Benihasu, Aonami, Kogane or Hisui with /faction. Faction wars: hold the points and bring the relic home. Traffic on the Loop Road, /car brings your car back, waystations replace the trains (/travel), boss defeat cutscenes and heavier hits."
+  },
+  {
+   "title": "Four factions",
+   "date": "2026-12-22",
+   "text": "Join Benihasu, Aonami, Kogane or Hisui with /faction. Faction wars: hold the points and bring the relic home. Traffic on the Loop Road, /car brings your car back, waystations replace the trains (/travel), boss defeat cutscenes and heavier hits."
+  },
+  {
    "title": "The Campaign",
    "date": "2026-12-22",
    "text": "25 bosses, each with its own arena, story and voice. Beat them to unlock your skills. Gacha skins, energy foods, city crowds and fewer MTR trains."
-  },
-  {
-   "title": "Launcher 1.2.1: My mods",
-   "date": "2026-12-19",
-   "text": "Press My mods under Play to add your own mods (drag .jar files in). They stay installed through every update."
-  },
-  {
-   "title": "Launcher 1.2.0",
-   "date": "2026-12-19",
-   "text": "The launcher now updates itself. Install 1.2.0 once from the website; after that new launchers arrive on their own."
   }
  ],
  "files": [
@@ -46,11 +46,11 @@
    "url": "https://github.com/daglonacandygame67/showdown-launcher/releases/download/pack-2026-12-18/CMA_Transport_Pack_v3.3-26.1.jar"
   },
   {
-   "path": "mods/ContinuityNeoForge-3.0.13+26.1.2.jar",
-   "sha1": "6534637d8eae0099361ea2f46343eafeb92415db",
-   "size": 1011420,
-   "name": "ContinuityNeoForge-3.0.13+26.1.2",
-   "url": "https://cdn.modrinth.com/data/AOAMhINn/versions/ZDOfBX7q/ContinuityNeoForge-3.0.13%2B26.1.2.jar"
+   "path": "mods/ContinuityNeoForge-3.0.15+26.1.2.jar",
+   "sha1": "1e74cc83f822716255188f5b5e9da71371a27faa",
+   "size": 1013804,
+   "name": "ContinuityNeoForge-3.0.15+26.1.2",
+   "url": "https://cdn.modrinth.com/data/AOAMhINn/versions/PKVWBMLd/ContinuityNeoForge-3.0.15%2B26.1.2.jar"
   },
   {
    "path": "mods/CreativeCore_NEOFORGE_v2.14.16_mc26.1.2.jar",
@@ -60,11 +60,11 @@
    "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/OqoUKynf/CreativeCore_NEOFORGE_v2.14.16_mc26.1.2.jar"
   },
   {
-   "path": "mods/FramedBlocks-11.4.0.jar",
-   "sha1": "92402555bba5423cd96aaf23262e320c00d8b845",
-   "size": 5180818,
-   "name": "FramedBlocks-11.4.0",
-   "url": "https://cdn.modrinth.com/data/wbgfS34j/versions/HKuGyb68/FramedBlocks-11.4.0.jar"
+   "path": "mods/FramedBlocks-11.4.1.jar",
+   "sha1": "9bcc7ec2f4847c77ce050a2a0407f5d55b2aed43",
+   "size": 5217427,
+   "name": "FramedBlocks-11.4.1",
+   "url": "https://cdn.modrinth.com/data/wbgfS34j/versions/F1SeKa4u/FramedBlocks-11.4.1.jar"
   },
   {
    "path": "mods/GoldenAerotransport.3.3-1.21.1.jar",
@@ -74,11 +74,11 @@
    "url": "https://github.com/daglonacandygame67/showdown-launcher/releases/download/pack-2026-12-18/GoldenAerotransport.3.3-1.21.1.jar"
   },
   {
-   "path": "mods/ImmediatelyFast-NeoForge-1.15.3+26.1.jar",
-   "sha1": "bb10bdde4199da3cb7a2a64f9e3274a46218c9f1",
-   "size": 312276,
-   "name": "ImmediatelyFast-NeoForge-1.15.3+26.1",
-   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/adbrNJLm/ImmediatelyFast-NeoForge-1.15.3%2B26.1.jar"
+   "path": "mods/ImmediatelyFast-NeoForge-1.15.4+26.1.jar",
+   "sha1": "bdba8227d22d7d5bc103e59a7534f57bc908c362",
+   "size": 327473,
+   "name": "ImmediatelyFast-NeoForge-1.15.4+26.1",
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/XNvwXxE6/ImmediatelyFast-NeoForge-1.15.4%2B26.1.jar"
   },
   {
    "path": "mods/Immersive Vehicles-26.1-24.0.0.jar",
@@ -123,11 +123,11 @@
    "url": "https://cdn.modrinth.com/data/2fltysAl/versions/fbGxD1My/StrawStatues-v26.1.0-mc26.1.x-NeoForge.jar"
   },
   {
-   "path": "mods/architectury-neoforge-20.2.19.jar",
-   "sha1": "fcc0085769b9fae7593ff45334063e0c00a734ed",
-   "size": 648821,
-   "name": "architectury-neoforge-20.2.19",
-   "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/PEfNiMIG/architectury-neoforge-20.2.19.jar"
+   "path": "mods/architectury-neoforge-20.2.20.jar",
+   "sha1": "58bccb0f4322a06d005398d1cff0670308dd4784",
+   "size": 648852,
+   "name": "architectury-neoforge-20.2.20",
+   "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/LMBZQeF1/architectury-neoforge-20.2.20.jar"
   },
   {
    "path": "mods/balm-neoforge-26.1.2-26.1.2.16.jar",
@@ -151,32 +151,32 @@
    "url": "https://cdn.modrinth.com/data/u58R1TMW/versions/Fdq3p4uT/connector-3.0.0-beta.7%2B26.1.2-full.jar"
   },
   {
-   "path": "mods/decocraft-4.0.1-26.1-26.1.2-neoforge.jar",
-   "sha1": "767e3f73f8403fd75982f649876e10718caec269",
-   "size": 17802114,
-   "name": "decocraft-4.0.1-26.1-26.1.2-neoforge",
-   "url": "https://cdn.modrinth.com/data/IZJSgKZe/versions/Ky6SvnkE/decocraft-4.0.1-26.1-26.1.2-neoforge.jar"
+   "path": "mods/decocraft-4.0.5-26.1-26.1.2-neoforge.jar",
+   "sha1": "e12e82e8573e942ad9faae33a2ca48e0e2c8df17",
+   "size": 17838484,
+   "name": "decocraft-4.0.5-26.1-26.1.2-neoforge",
+   "url": "https://cdn.modrinth.com/data/IZJSgKZe/versions/KfkU7K92/decocraft-4.0.5-26.1-26.1.2-neoforge.jar"
   },
   {
-   "path": "mods/entity_model_features-3.3.16-26.1-neoforge.jar",
-   "sha1": "1153e9c60aa66101ba7c6e6d7f0be4a1af28939b",
-   "size": 687442,
-   "name": "entity_model_features-3.3.16-26.1-neoforge",
-   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/7R4t8yHv/entity_model_features-3.3.16-26.1-neoforge.jar"
+   "path": "mods/entity_model_features-3.3.17-26.1-neoforge.jar",
+   "sha1": "fa9fafc80b6d1a5b95fa44c34feb9b1711fafe03",
+   "size": 690902,
+   "name": "entity_model_features-3.3.17-26.1-neoforge",
+   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/VevOc28i/entity_model_features-3.3.17-26.1-neoforge.jar"
   },
   {
-   "path": "mods/entity_texture_features-7.2.9-26.1-neoforge.jar",
-   "sha1": "0c798a77d93177636cb5d1697bbcc0078f34502b",
-   "size": 814896,
-   "name": "entity_texture_features-7.2.9-26.1-neoforge",
-   "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/xiyAkNMC/entity_texture_features-7.2.9-26.1-neoforge.jar"
+   "path": "mods/entity_texture_features-7.2.11-26.1-neoforge.jar",
+   "sha1": "5c21644efc02fe9c06a9d2e5e9a9d92d7962bb27",
+   "size": 832646,
+   "name": "entity_texture_features-7.2.11-26.1-neoforge",
+   "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/4wHJwFW4/entity_texture_features-7.2.11-26.1-neoforge.jar"
   },
   {
-   "path": "mods/entityculling-neoforge-1.12.1-mc26.1.2.jar",
-   "sha1": "4abca810f3a00ffe4b12a495c7930b4edd073627",
-   "size": 1510415,
-   "name": "entityculling-neoforge-1.12.1-mc26.1.2",
-   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/4CRBC5eL/entityculling-neoforge-1.12.1-mc26.1.2.jar"
+   "path": "mods/entityculling-neoforge-1.12.3-mc26.1.2.jar",
+   "sha1": "5d5993b10684f9437548cf04baa49ebac4ee3798",
+   "size": 1513306,
+   "name": "entityculling-neoforge-1.12.3-mc26.1.2",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/4VuJpetg/entityculling-neoforge-1.12.3-mc26.1.2.jar"
   },
   {
    "path": "mods/ferritecore-9.0.0-neoforge.jar",
@@ -200,11 +200,11 @@
    "url": "https://github.com/MrCrayfish/Framework/releases/download/v0.13.23%2B26.1.2/framework-neoforge-0.13.23%2B26.1.2-signed.jar"
   },
   {
-   "path": "mods/fusion-1.3.17.1-neoforge-mc26.1.jar",
-   "sha1": "50a04d3de203f569643e60066a8b1e7fda38b3b2",
-   "size": 940380,
-   "name": "fusion-1.3.17.1-neoforge-mc26.1",
-   "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/HlcAm2bE/fusion-1.3.17.1-neoforge-mc26.1.jar"
+   "path": "mods/fusion-1.3.18-neoforge-mc26.1.jar",
+   "sha1": "c5fefe60549d9bccf7db89bde174f3bf7a31233a",
+   "size": 940674,
+   "name": "fusion-1.3.18-neoforge-mc26.1",
+   "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/zObFnVHM/fusion-1.3.18-neoforge-mc26.1.jar"
   },
   {
    "path": "mods/fzzy_config-0.7.7+26.1+neoforge.jar",
@@ -298,11 +298,11 @@
    "url": "https://cdn.modrinth.com/data/gKNuqaQq/versions/3yeA2dj0/netmusic-1.5.2-neoforge%2Bmc26.1.jar"
   },
   {
-   "path": "mods/particlerain-4.0.4+26.1-neoforge.jar",
-   "sha1": "91fd2ea5c6308b8e0a973b313d44772b5e22125c",
-   "size": 625382,
-   "name": "particlerain-4.0.4+26.1-neoforge",
-   "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/NQcLgjMJ/particlerain-4.0.4%2B26.1-neoforge.jar"
+   "path": "mods/particlerain-4.0.5+26.1-neoforge.jar",
+   "sha1": "b457584243205d464a3acbac25f054e7077941bb",
+   "size": 625525,
+   "name": "particlerain-4.0.5+26.1-neoforge",
+   "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/DsLZ99RS/particlerain-4.0.5%2B26.1-neoforge.jar"
   },
   {
    "path": "mods/puzzleslib-v26.1.16-mc26.1.x+neoforge.jar",
@@ -347,11 +347,11 @@
    "url": "https://github.com/daglonacandygame67/showdown-launcher/releases/download/pack-2026-12-18/showdown_portcompat-1.0.1%2B26.1.2.jar"
   },
   {
-   "path": "mods/sodium-neoforge-0.9.2+mc26.1.2.jar",
-   "sha1": "e03e21bf6553fc517241d59c2c116b8e5cc882f8",
-   "size": 1260562,
-   "name": "sodium-neoforge-0.9.2+mc26.1.2",
-   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/zg4YQ9EL/sodium-neoforge-0.9.2%2Bmc26.1.2.jar"
+   "path": "mods/sodium-neoforge-0.9.4+mc26.1.2.jar",
+   "sha1": "cb48a9ea7d0bc6aaa64f525620e8fa18ffad7565",
+   "size": 1270134,
+   "name": "sodium-neoforge-0.9.4+mc26.1.2",
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/STlXiM1W/sodium-neoforge-0.9.4%2Bmc26.1.2.jar"
   },
   {
    "path": "mods/sound-physics-remastered-neoforge-1.5.5+26.1.2.jar",
@@ -375,11 +375,11 @@
    "url": "https://github.com/daglonacandygame67/showdown-launcher/releases/download/pack-2026-12-18/ultramarine-0.7%2B26.1.2.jar"
   },
   {
-   "path": "mods/voicechat-neoforge-2.6.27+26.1.2.jar",
-   "sha1": "ccb8fe86f238f7ddbdac26a07e74038637e14d33",
-   "size": 4936687,
-   "name": "voicechat-neoforge-2.6.27+26.1.2",
-   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/Y3Tj2rj5/voicechat-neoforge-2.6.27%2B26.1.2.jar"
+   "path": "mods/voicechat-neoforge-2.6.28+26.1.2.jar",
+   "sha1": "bd2036a4bf596d58c6f0f3584e562ba4941bdb25",
+   "size": 4936760,
+   "name": "voicechat-neoforge-2.6.28+26.1.2",
+   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/GOfxDIvP/voicechat-neoforge-2.6.28%2B26.1.2.jar"
   },
   {
    "path": "mods/yuushya-26.1-neoforge-2.3.0.jar",
