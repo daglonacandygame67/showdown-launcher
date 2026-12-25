@@ -432,12 +432,12 @@
    "lite": true
   },
   {
-   "path": "mods/showdown-1.5.1-26.1.2.jar",
-   "sha1": "407299cca1ac14c0cba37aaacb03bd09c2b961f7",
-   "size": 56366983,
-   "name": "showdown-1.5.1-26.1.2",
+   "path": "mods/showdown-1.5.2-26.1.2.jar",
+   "sha1": "8da20f2d7cf0a11adf4a0d8ffa644202f49925b4",
+   "size": 56366986,
+   "name": "showdown-1.5.2-26.1.2",
    "lite": true,
-   "url": "https://github.com/daglonacandygame67/showdown-launcher/releases/download/pack-2026-12-18/showdown-1.5.1-26.1.2.jar"
+   "url": "https://github.com/daglonacandygame67/showdown-launcher/releases/download/pack-2026-12-18/showdown-1.5.2-26.1.2.jar"
   },
   {
    "path": "mods/showdown_flight-1.7.1.jar",
